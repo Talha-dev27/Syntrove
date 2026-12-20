@@ -1,6 +1,6 @@
-# CodePilot AI 
+# Syntrove
 
-CodePilot AI is a FastAPI app with a browser workspace for model chat, GitHub sign-in, repository browsing, and selected-file context. It uses a configurable OpenAI-compatible model endpoint (Groq by default) and PostgreSQL-backed encrypted GitHub tokens. Repository changes remain proposals; the app does not write code, create branches, or execute code.
+Syntrove is a FastAPI coding assistant with model chat, GitHub sign-in, repository browsing, and selected-file context. It uses a configurable OpenAI-compatible model endpoint (Groq by default) and PostgreSQL-backed encrypted GitHub tokens. Repository changes remain proposals; the app does not write code, create branches, or execute code.
 
 ## Security and GitHub setup
 
