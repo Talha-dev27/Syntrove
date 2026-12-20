@@ -22,7 +22,7 @@ async def lifespan(_app: FastAPI):
     pool.close()
 
 
-app = FastAPI(title="CodePilot AI API", version="0.2.0", lifespan=lifespan)
+app = FastAPI(title="Syntrove API", version="0.3.0", lifespan=lifespan)
 app.add_middleware(SessionMiddleware, secret_key=settings.session_secret, https_only=settings.app_base_url.startswith("https://"), same_site="lax")
 
 
@@ -129,7 +129,7 @@ async def chat(payload: ChatRequest):
     messages = [{
         "role": "system",
         "content": (
-            "You are CodePilot AI, a coding assistant for Python, JavaScript, and TypeScript. "
+            "You are Syntrove, a coding assistant for Python, JavaScript, and TypeScript. "
             "Give actionable proposed changes, but do not claim to edit or execute code. "
             "Any future repository changes require explicit user approval. "
             f"The selected language is {payload.language}. "
